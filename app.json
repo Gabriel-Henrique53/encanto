@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Encantos de Garanhuns",
+    "slug": "encantos-de-garanhuns",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F0E5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.estudante.encantosgaranhuns"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#164F3A"
+      },
+      "package": "com.estudante.encantosgaranhuns"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
